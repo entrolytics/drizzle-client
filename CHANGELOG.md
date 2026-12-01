@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite and test tooling.
+
 ## [4.0.1] - 2026-11-28
 
 ### Changed
